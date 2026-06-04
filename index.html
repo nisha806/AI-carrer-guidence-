@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Pathfinder | Student RAG Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎓 Student Career Pathfinder</h1>
+      <p>AI-powered career guidance platform that analyzes student profiles and recommends ideal careers, certifications, and learning resources.</p>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab-button active" data-tab="career">🧭 Career Builder</button>
+      <button class="tab-button" data-tab="chat">💬 AI Mentor</button>
+    </nav>
+
+    <main>
+      <div class="tab-content active" id="career-tab">
+        <section class="profile-container">
+          <h2>Build Your Career Path</h2>
+          <p class="info-text">Tell us about your skills, interests, and goals so the AI can recommend careers, certifications, and learning resources.</p>
+
+          <form id="careerForm" class="career-form">
+            <div class="grid-row">
+              <label>
+                Full Name
+                <input id="studentName" type="text" placeholder="e.g. Maya" />
+              </label>
+              <label>
+                Education Stage
+                <select id="educationStage">
+                  <option value="High School">High School</option>
+                  <option value="Undergraduate">Undergraduate</option>
+                  <option value="Graduate">Graduate</option>
+                  <option value="Early Professional">Early Professional</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="grid-row">
+              <label>
+                Key Skills
+                <input id="skills" type="text" placeholder="e.g. problem solving, coding, communication" required />
+              </label>
+              <label>
+                Interests
+                <input id="interests" type="text" placeholder="e.g. technology, design, teaching" required />
+              </label>
+            </div>
+
+            <label>
+              Career Goals
+              <textarea id="goals" rows="3" placeholder="Describe your career goals or passions..."></textarea>
+            </label>
+
+            <label>
+              Preferred Industries
+              <input id="preferredIndustries" type="text" placeholder="e.g. fintech, education, creative media" />
+            </label>
+
+            <label>
+              Learning Style
+              <input id="learningStyle" type="text" placeholder="e.g. hands-on, courses, mentorship" />
+            </label>
+
+            <button type="submit" class="btn-primary">Generate Recommendations</button>
+            <p id="careerError" class="error-message" aria-live="assertive"></p>
+          </form>
+
+          <div id="careerResults" class="results-container"></div>
+        </section>
+      </div>
+
+      <div class="tab-content" id="chat-tab">
+        <section class="chat-container">
+          <h2>AI Mentor Chat</h2>
+          <p class="info-text">Ask questions about career choices, certifications, study plans, or doubts and get AI guidance grounded in career knowledge.</p>
+
+          <div class="chat-history" id="chatHistory">
+            <div class="chat-message assistant">
+              <p>👋 Hello! I am your AI mentor. Ask me about career paths, certifications, learning resources, or how to turn your skills into a strong career plan.</p>
+            </div>
+          </div>
+
+          <form id="chatForm" class="chat-form">
+            <div class="input-group">
+              <textarea id="chatMessage" rows="3" placeholder="Type your question here..." required></textarea>
+              <button type="submit" class="btn-primary">Send</button>
+            </div>
+            <p id="chatError" class="error-message" aria-live="assertive"></p>
+          </form>
+
+          <div id="chatSources" class="sources-container"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2026 Student Career Pathfinder. This platform uses a career guidance knowledge base and AI-powered retrieval to help students explore meaningful pathways.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+﻿[
+  {
+    "title": "Career Assessment Framework",
+    "category": "strategy",
+    "source": "Career Assessment Framework",
+    "content": "Use student skills, interests, values, and personality to identify strong career directions. Start by mapping natural strengths and preferred work styles to possible roles, such as analytical, creative, teaching, or technical professions. Prioritize careers with clear learning paths and transferable certifications."
+  },
+  {
+    "title": "Software Engineering Path",
+    "category": "technology",
+    "source": "Software Engineering Path",
+    "content": "Software engineering is ideal for students who enjoy problem solving, logic, and building digital products. Key skills include programming, system design, collaboration, and version control. Recommended certifications include AWS Certified Developer, Microsoft Azure Fundamentals, Google Associate Cloud Engineer, and free learning resources such as freeCodeCamp, Codecademy, and the Harvard CS50 course."
+  },
+  {
+    "title": "Data Science and Analytics",
+    "category": "technology",
+    "source": "Data Science and Analytics",
+    "content": "Data science suits students who enjoy statistics, storytelling, and working with data. Core skills include Python, data visualization, statistical modeling, and communication. Certifications like IBM Data Science Professional Certificate, Google Data Analytics Certificate, and Tableau Specialist help validate ability. Use resources like Coursera, Kaggle, and edX to build projects."
+  },
+  {
+    "title": "Creative Design and Digital Media",
+    "category": "creative",
+    "source": "Creative Design and Digital Media",
+    "content": "Creative students can thrive in design, UX/UI, multimedia, and content creation. Important skills include visual communication, prototyping, user research, and storytelling. Useful certifications are Adobe Certified Professional, Google UX Design Certificate, and HubSpot Content Marketing. Start with online portfolios, Behance, and hands-on design challenges."
+  },
+  {
+    "title": "Business and Management",
+    "category": "business",
+    "source": "Business and Management",
+    "content": "Students interested in leadership, organization, and strategy should explore business analysis, project management, or marketing. Talents in communication, planning, and financial awareness are strong signals. Certifications like PMP (preparing for later), Google Project Management, and HubSpot Marketing can boost credibility. Practice with case studies, internships, and business simulations."
+  },
+  {
+    "title": "Engineering and Applied Sciences",
+    "category": "engineering",
+    "source": "Engineering and Applied Sciences",
+    "content": "Engineering careers are an excellent fit for students who like building systems, experimenting, and solving real-world problems. Areas include mechanical, electrical, civil, and environmental engineering. Build technical skills by taking STEM courses, participating in robotics or maker clubs, and using simulation tools. Certifications such as SolidWorks, Autodesk, and basic engineering fundamentals can be helpful."
+  },
+  {
+    "title": "Health Sciences and Education",
+    "category": "health",
+    "source": "Health Sciences and Education",
+    "content": "Health sciences and education roles match students who value service, communication, and helping others. Core strengths include empathy, organization, and attention to detail. Explore certifications like CPR/First Aid, teaching assistant credentials, or mental health first aid. Learn through volunteering, online courses, and mentorship programs."
+  },
+  {
+    "title": "Emerging Tech and Certifications",
+    "category": "certifications",
+    "source": "Emerging Tech and Certifications",
+    "content": "Emerging career pathways include AI, cybersecurity, cloud computing, and product management. Students should focus on a strong technical or analytical foundation while developing soft skills. Recommended entry certifications include Google IT Support, CompTIA Security+, AWS Cloud Practitioner, and AI-focused introductory certificates. Combine certifications with portfolio projects and community learning to stand out."
+  }
+]
